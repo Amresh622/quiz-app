@@ -1,0 +1,163 @@
+{
+  "easy": [
+    {
+      "question": "What is the capital of France?",
+      "options": ["Paris", "London", "Berlin", "Madrid"],
+      "answer": "Paris"
+    },
+    {
+      "question": "Which planet is known as the Red Planet?",
+      "options": ["Venus", "Mars", "Jupiter", "Saturn"],
+      "answer": "Mars"
+    },
+    {
+      "question": "What is 5 + 7?",
+      "options": ["10", "11", "12", "13"],
+      "answer": "12"
+    },
+    {
+      "question": "Which gas do humans breathe in to survive?",
+      "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Helium"],
+      "answer": "Oxygen"
+    },
+    {
+      "question": "What is the largest mammal?",
+      "options": ["Elephant", "Blue Whale", "Giraffe", "Shark"],
+      "answer": "Blue Whale"
+    },
+    {
+      "question": "Which color is made by mixing red and blue?",
+      "options": ["Green", "Purple", "Orange", "Pink"],
+      "answer": "Purple"
+    },
+    {
+      "question": "How many days are there in a leap year?",
+      "options": ["365", "366", "367", "364"],
+      "answer": "366"
+    },
+    {
+      "question": "What is the capital of India?",
+      "options": ["Mumbai", "Kolkata", "New Delhi", "Chennai"],
+      "answer": "New Delhi"
+    },
+    {
+      "question": "Which animal is known as man's best friend?",
+      "options": ["Cat", "Dog", "Horse", "Parrot"],
+      "answer": "Dog"
+    },
+    {
+      "question": "How many hours are there in a day?",
+      "options": ["12", "24", "48", "36"],
+      "answer": "24"
+    }
+  ],
+  "medium": [
+    {
+      "question": "Who developed the theory of relativity?",
+      "options": ["Newton", "Einstein", "Tesla", "Galileo"],
+      "answer": "Einstein"
+    },
+    {
+      "question": "Which gas do plants absorb during photosynthesis?",
+      "options": ["Oxygen", "Carbon Dioxide", "Nitrogen", "Helium"],
+      "answer": "Carbon Dioxide"
+    },
+    {
+      "question": "Which element has the chemical symbol 'Na'?",
+      "options": ["Sodium", "Nitrogen", "Nickel", "Neon"],
+      "answer": "Sodium"
+    },
+    {
+      "question": "Which ocean is the largest?",
+      "options": ["Atlantic", "Pacific", "Indian", "Arctic"],
+      "answer": "Pacific"
+    },
+    {
+      "question": "Who painted the Mona Lisa?",
+      "options": ["Van Gogh", "Picasso", "Leonardo da Vinci", "Michelangelo"],
+      "answer": "Leonardo da Vinci"
+    },
+    {
+      "question": "In which year did World War II end?",
+      "options": ["1942", "1945", "1939", "1950"],
+      "answer": "1945"
+    },
+    {
+      "question": "What is the boiling point of water at sea level?",
+      "options": ["90°C", "95°C", "100°C", "110°C"],
+      "answer": "100°C"
+    },
+    {
+      "question": "What is the capital city of Australia?",
+      "options": ["Sydney", "Melbourne", "Canberra", "Brisbane"],
+      "answer": "Canberra"
+    },
+    {
+      "question": "Which instrument measures atmospheric pressure?",
+      "options": ["Thermometer", "Barometer", "Hygrometer", "Altimeter"],
+      "answer": "Barometer"
+    },
+    {
+      "question": "Who is known as the 'Father of Computers'?",
+      "options": ["Charles Babbage", "Alan Turing", "Bill Gates", "Steve Jobs"],
+      "answer": "Charles Babbage"
+    }
+  ],
+  "hard": [
+    {
+      "question": "Which is the smallest prime number greater than 100?",
+      "options": ["101", "103", "107", "109"],
+      "answer": "101"
+    },
+    {
+      "question": "In which year was the first computer virus created?",
+      "options": ["1971", "1983", "1990", "2000"],
+      "answer": "1971"
+    },
+    {
+      "question": "What is the derivative of sin(x)?",
+      "options": ["cos(x)", "-cos(x)", "-sin(x)", "tan(x)"],
+      "answer": "cos(x)"
+    },
+    {
+      "question": "Which scientist proposed the law of universal gravitation?",
+      "options": ["Newton", "Einstein", "Kepler", "Galileo"],
+      "answer": "Newton"
+    },
+    {
+      "question": "Which country first used paper money?",
+      "options": ["India", "China", "Egypt", "Greece"],
+      "answer": "China"
+    },
+    {
+      "question": "What is the hardest natural substance on Earth?",
+      "options": ["Diamond", "Gold", "Iron", "Platinum"],
+      "answer": "Diamond"
+    },
+    {
+      "question": "In computing, what does 'CPU' stand for?",
+      "options": [
+        "Central Process Unit",
+        "Central Processing Unit",
+        "Computer Power Unit",
+        "Control Processing Unit"
+      ],
+      "answer": "Central Processing Unit"
+    },
+    {
+      "question": "Which metal has the symbol 'Hg'?",
+      "options": ["Mercury", "Magnesium", "Manganese", "Hydrogen"],
+      "answer": "Mercury"
+    },
+    {
+      "question": "Who wrote 'The Republic'?",
+      "options": ["Plato", "Aristotle", "Socrates", "Descartes"],
+      "answer": "Plato"
+    },
+    {
+      "question": "Which is the longest river in the world?",
+      "options": ["Amazon", "Nile", "Yangtze", "Mississippi"],
+      "answer": "Nile"
+    }
+  ]
+}
